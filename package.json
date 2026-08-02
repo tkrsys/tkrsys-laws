@@ -1,0 +1,22 @@
+{
+  "name": "tkrsys-laws",
+  "version": "1.0.0",
+  "private": true,
+  "description": "tkrsys 法令ガイド：民法・行政法・社会保険法（健康保険法）の重要条文を 1 つに統合した条文解説ポータル",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.13"
+  }
+}
