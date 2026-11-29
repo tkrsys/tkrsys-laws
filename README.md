@@ -1,3 +1,6 @@
+> **このサイトは 2026-11-29 に教材ポータルへ移しました。** 新しい場所は https://tkrsys-contents.vercel.app/laws （リポジトリは tkrsys/tkrsys-contents の `app/laws/`）。
+> ここは旧URLを転送するためだけに残しています（`next.config.mjs` の redirects）。条文を直すときは移設先を直してください。
+
 # tkrsys 法令ガイド (tkrsys-laws)
 
 民法・行政法・社会保険法（健康保険法）の重要条文を 1 つに統合した条文解説ポータル。
